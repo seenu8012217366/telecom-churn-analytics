@@ -1,0 +1,33 @@
+# Virtual Environment
+telecom_env/
+venv/
+airflow_env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Airflow
+airflow/logs/
+airflow/airflow.db
+
+# Data Files (Large Raw Files)
+data/raw/
+
+# Model Files
+outputs/
+models/
+
+# OS Files
+Thumbs.db
+.DS_Store
